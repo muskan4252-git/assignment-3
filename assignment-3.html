@@ -1,0 +1,433 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Assignment-3</title>
+    <!-- font cdn -->
+    <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&display=swap" rel="stylesheet">
+    <!-- tailwind cdn -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <!-- daisyui cdn -->
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>  
+     
+</head>
+<style>
+    .manrope {
+  font-family: "Manrope", sans-serif;
+  }
+</style>
+<style type="text/tailwindcss">
+      @theme {
+        --color-clifford: #ABEF5F;
+        --color-clifford-two:rgba(171, 239, 95, 0.5);
+        --color-clifford-three:rgba(171, 239, 95, 0.2);
+      
+      }
+</style>
+<body>
+    
+  <!-- header -->
+
+  <header class=" bg-linear-to-t from-[#FFFFFF] to-gray-100">
+    <!-- navbar -->
+    <nav class="md:mx-40">
+   <div class="navbar py-5">
+  <div class="navbar-start">
+    <div class="dropdown">
+      <div tabindex="0" role="button" class="btn btn-ghost lg:hidden">
+        <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor"> <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h8m-8 6h16" /> </svg>
+      </div>
+      <ul
+        tabindex="0"
+        class="menu menu-sm dropdown-content bg-base-100 rounded-box z-1 mt-3 w-52 p-2 shadow">
+       <li class="font-medium"><a>Home</a></li>
+      <li class="text-gray-500"><a>Services</a></li>
+      <li class="text-gray-500"><a>Portfolio</a></li>
+      <li class="text-gray-500"><a>Blogs</a></li>
+      <li class="text-gray-500"><a>Contact Us</a></li>
+      </ul>
+    </div><div class="flex items-center gap-1">
+      <div class="bg-clifford rounded-full p-1"><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-5">
+  <path stroke-linecap="round" stroke-linejoin="round" d="m4.5 19.5 15-15m0 0H8.25m11.25 0v11.25" />
+  </svg></div> <a class="font-bold md:text-3xl text-2xl">Rinterio</a></div>
+
+  </div>
+  <div class="navbar-center hidden lg:flex">
+    <ul class="menu menu-horizontal px-1">
+      <li class="font-medium"><a>Home</a></li>
+      <li class="text-gray-500"><a>Services</a></li>
+      <li class="text-gray-500"><a>Portfolio</a></li>
+      <li class="text-gray-500"><a>Blogs</a></li>
+      <li class="text-gray-500"><a>Contact Us</a></li>
+    </ul>
+  </div>
+  <div class="navbar-end">
+    <div class="flex items-center gap-6">
+     <div class="bg-white rounded-full p-2"><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-5">
+  <path stroke-linecap="round" stroke-linejoin="round" d="m21 21-5.197-5.197m0 0A7.5 7.5 0 1 0 5.196 5.196a7.5 7.5 0 0 0 10.607 10.607Z" />
+</svg>
+</div>
+     <div class="bg-white rounded-full p-2"><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-5">
+  <path stroke-linecap="round" stroke-linejoin="round" d="M2.25 3h1.386c.51 0 .955.343 1.087.835l.383 1.437M7.5 14.25a3 3 0 0 0-3 3h15.75m-12.75-3h11.218c1.121-2.3 2.1-4.684 2.924-7.138a60.114 60.114 0 0 0-16.536-1.84M7.5 14.25 5.106 5.272M6 20.25a.75.75 0 1 1-1.5 0 .75.75 0 0 1 1.5 0Zm12.75 0a.75.75 0 1 1-1.5 0 .75.75 0 0 1 1.5 0Z" />
+</svg>
+</div>
+      <div>
+        <a class="btn bg-clifford md:py-5 py-7 font-bold text-xl rounded-full">Book Consult <div class="bg-black text-white rounded-full p-1"><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-5">
+  <path stroke-linecap="round" stroke-linejoin="round" d="m4.5 19.5 15-15m0 0H8.25m11.25 0v11.25" />
+</svg></div></a>
+      </div>
+    </div>
+  </div>
+</div>
+  </nav>
+
+  <!-- banner -->
+
+  <div class="md:mx-40">
+    <div class="hero">
+  <div class="hero-content text-center">
+    <div class="max-w-full flex flex-col items-center space-y-4">
+      <img src="assets/banner.png" alt="">
+      <h1 class="md:text-6xl text-4xl font-extrabold">A barn house of this design has a <br> striking appearance</h1>
+      <p class="font-medium text-gray-500 py-6">
+        The barn house captivates with its blend of rustic charm and modern sophistication, featuring weathered wood, sleek metal <br> accents, and large windows that flood the space with natural light.
+      </p>
+      <button class="btn bg-clifford-two flex gap-2 text-gray-700 rounded-full py-5 font-bold text-xl">View Details<div class="bg-clifford text-black rounded-full p-1"><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-5">
+  <path stroke-linecap="round" stroke-linejoin="round" d="m4.5 19.5 15-15m0 0H8.25m11.25 0v11.25" />
+  </svg></div></button>
+    </div>
+  </div>
+</div>
+  </div>
+  </header>
+  
+
+  <!-- main -->
+   <main class="bg-gray-100">
+
+    <section class="my-24 md:mx-40 mx-10 py-10">
+      <div class="relative md:-top-2 -top-4 -left-13"> <img src="assets/Vector.png" alt=""></div>
+       <div class="md:flex gap-12 items-center">
+        <!-- text -->
+        <div class="space-y-6 mb-5">
+       
+      <button class="font-semibold flex text-gray-600 py-1 px-2 rounded-full bg-white"><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-5">
+  <path stroke-linecap="round" stroke-linejoin="round" d="M17.25 8.25 21 12m0 0-3.75 3.75M21 12H3" />
+</svg> About Us</button>
+        <h3 class="font-extrabold md:text-4xl text-3xl">We design thoughtful, liveable spaces</h3>
+        <p class="font-medium text-gray-500">The barn house captivates with its blend of rustic charm and 
+          modern sophistication, featuring weathered wood, sleek metal accents.</p>
+          <!-- card -->
+           <div class="flex items-center gap-3 bg-white p-5 rounded-lg">
+            <img src="assets/commercial.png" alt="">
+            <div>
+              <h4 class="font-bold text-xl">Commercial</h4>
+            <p class="font-medium text-gray-400">The barn house captivates with its blend of rustic charm and modern.</p>
+            </div>
+           </div>
+
+           <div class="flex items-center gap-3 bg-white p-5 rounded-lg">
+            <img src="assets/residential.png" alt="">
+            <div>
+              <h4 class="font-bold text-xl">Residential</h4>
+            <p class="font-medium text-gray-400">The barn house captivates with its blend of rustic charm and modern.</p>
+            </div>
+           </div>
+
+       </div>
+       <!-- image -->
+        <div><img src="assets/Rectangle.png" alt=""></div>
+       </div>
+    </section>
+  
+    <section class="md:mx-40 mx-10 mb-24">
+      <div class="grid md:grid-cols-4 grid-cols-2 gap-5 bg-white rounded-xl py-12">
+        <div class="flex flex-col items-center space-y-2">
+          <!-- icon -->
+          <div class="text-gray-500"><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-9">
+  <path stroke-linecap="round" stroke-linejoin="round" d="M7.5 8.25h9m-9 3H12m-9.75 1.51c0 1.6 1.123 2.994 2.707 3.227 1.129.166 2.27.293 3.423.379.35.026.67.21.865.501L12 21l2.755-4.133a1.14 1.14 0 0 1 .865-.501 48.172 48.172 0 0 0 3.423-.379c1.584-.233 2.707-1.626 2.707-3.228V6.741c0-1.602-1.123-2.995-2.707-3.228A48.394 48.394 0 0 0 12 3c-2.392 0-4.744.175-7.043.513C3.373 3.746 2.25 5.14 2.25 6.741v6.018Z" />
+</svg></div>
+          <h3 class=" font-extrabold text-4xl">235+</h3>
+          <p class="text-gray-500 font-medium">Happy Client Review</p>
+        </div>
+
+         <div class="flex flex-col items-center space-y-2">
+          <!-- icon -->
+          <div class="text-gray-500"><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-9">
+  <path stroke-linecap="round" stroke-linejoin="round" d="M10.5 19.5h3m-6.75 2.25h10.5a2.25 2.25 0 0 0 2.25-2.25v-15a2.25 2.25 0 0 0-2.25-2.25H6.75A2.25 2.25 0 0 0 4.5 4.5v15a2.25 2.25 0 0 0 2.25 2.25Z" />
+</svg>
+</div>
+          <h3 class=" font-extrabold text-4xl">50+</h3>
+          <p class="text-gray-500 font-medium">Work Departments</p>
+        </div>
+
+         <div class="flex flex-col items-center space-y-2">
+          <!-- icon -->
+          <div class="text-gray-500"><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-9">
+  <path stroke-linecap="round" stroke-linejoin="round" d="M18 18.72a9.094 9.094 0 0 0 3.741-.479 3 3 0 0 0-4.682-2.72m.94 3.198.001.031c0 .225-.012.447-.037.666A11.944 11.944 0 0 1 12 21c-2.17 0-4.207-.576-5.963-1.584A6.062 6.062 0 0 1 6 18.719m12 0a5.971 5.971 0 0 0-.941-3.197m0 0A5.995 5.995 0 0 0 12 12.75a5.995 5.995 0 0 0-5.058 2.772m0 0a3 3 0 0 0-4.681 2.72 8.986 8.986 0 0 0 3.74.477m.94-3.197a5.971 5.971 0 0 0-.94 3.197M15 6.75a3 3 0 1 1-6 0 3 3 0 0 1 6 0Zm6 3a2.25 2.25 0 1 1-4.5 0 2.25 2.25 0 0 1 4.5 0Zm-13.5 0a2.25 2.25 0 1 1-4.5 0 2.25 2.25 0 0 1 4.5 0Z" />
+</svg></div>
+          <h3 class=" font-extrabold text-4xl">30k+</h3>
+          <p class="text-gray-500 font-medium">Our Happy Client</p>
+        </div>
+
+         <div class="flex flex-col items-center space-y-2">
+          <!-- icon -->
+          <div class="text-gray-500"><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-9">
+  <path stroke-linecap="round" stroke-linejoin="round" d="M15 19.128a9.38 9.38 0 0 0 2.625.372 9.337 9.337 0 0 0 4.121-.952 4.125 4.125 0 0 0-7.533-2.493M15 19.128v-.003c0-1.113-.285-2.16-.786-3.07M15 19.128v.106A12.318 12.318 0 0 1 8.624 21c-2.331 0-4.512-.645-6.374-1.766l-.001-.109a6.375 6.375 0 0 1 11.964-3.07M12 6.375a3.375 3.375 0 1 1-6.75 0 3.375 3.375 0 0 1 6.75 0Zm8.25 2.25a2.625 2.625 0 1 1-5.25 0 2.625 2.625 0 0 1 5.25 0Z" />
+</svg></div>
+          <h3 class=" font-extrabold text-4xl">307+</h3>
+          <p class="text-gray-500 font-medium">Staff Members</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- work process -->
+    <section class="md:mx-40 mx-10 mb-18">
+      <!-- text -->
+      <div class="flex flex-col items-center text-center space-y-2">
+        <button class="font-semibold flex text-gray-600 py-1 px-3 rounded-full bg-white"><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-6">
+        <path stroke-linecap="round" stroke-linejoin="round" d="M17.25 8.25 21 12m0 0-3.75 3.75M21 12H3" />
+        </svg>How We Works</button>
+        <h3 class="font-extrabold md:text-4xl text-3xl">Our Works Process</h3>
+        <p class="font-medium text-gray-500 py-6">
+        The barn house captivates with its blend of rustic charm and modern sophistication, featuring weathered wood, sleek metal <br> accents, and large windows that flood the space with natural light.
+      </p>
+      </div>
+
+      <!-- card -->
+       <div class="grid md:grid-cols-4 grid-cols-1 gap-8 my-5">
+        <div class="bg-[#E7C1D3] rounded-xl p-4 space-y-2">
+          <img src="assets/concept.png" alt="">
+          <h4 class="font-bold text-xl">Residential</h4>
+          <p class="font-medium text-gray-500">The barn house captivates with its blend of rustic charm and modern.</p>
+        </div>
+        <div class="bg-[#EFDA6E] rounded-xl p-4 space-y-2">
+          <img src="assets/flow-chart.png" alt="">
+          <h4 class="font-bold text-xl">Design Process</h4>
+          <p class="font-medium text-gray-500">The barn house captivates with its blend of rustic charm and modern.</p>
+        </div>
+        <div class="bg-[#A4DAC3] rounded-xl p-4 space-y-2">
+          <img src="assets/vision.png" alt="">
+          <h4 class="font-bold text-xl">Supervision</h4>
+          <p class="font-medium text-gray-500">The barn house captivates with its blend of rustic charm and modern.</p>
+        </div>
+        <div class="bg-[#77AAEA] rounded-xl p-4 space-y-2">
+          <img src="assets/budget-planning.png" alt="">
+          <h4 class="font-bold text-xl">Budget Planning</h4>
+          <p class="font-medium text-gray-500">The barn house captivates with its blend of rustic charm and modern.</p>
+        </div>
+       </div>
+    </section>
+
+    <!-- portfolio -->
+      
+    <section class="bg-white mb-18">
+      <!-- text -->
+        <div class="pt-20 flex flex-col items-center text-center space-y-2">
+        <button class="font-semibold flex text-gray-600 py-1 px-3 rounded-full bg-clifford-three"><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-5">
+        <path stroke-linecap="round" stroke-linejoin="round" d="M17.25 8.25 21 12m0 0-3.75 3.75M21 12H3" />
+        </svg>Explore our Latest works</button>
+        <h3 class="font-extrabold md:text-4xl text-3xl">Our Latest Portfolio</h3>
+        <p class="font-medium text-gray-500 py-6">
+        The barn house captivates with its blend of rustic charm and modern sophistication, <br> featuring weathered wood, sleek metal accents.
+      </p>
+      </div>
+
+      <!-- grid -->
+       <div class="md:mx-42 mx-10 grid gap-6 my-5">
+        <div class="grid md:grid-cols-3 grid-cols-1 gap-6">
+          <!-- 1st -->
+         <div class="col-span-2">
+           <div class=" md:flex gap-5 border border-gray-300 rounded-xl p-6">
+            <img class="w-150" src="assets/img1.png" alt="">
+            <div class="space-y-4">
+              <h4 class="font-bold text-xl">Commercial</h4>
+              <p class="font-medium text-gray-500">The barn house captivates with its blend of rustic charm and modern. The barn house captivates with its blend of rustic charm and modern.</p>
+               <button class="text-xl flex gap-2 font-bold">View Details<div class="bg-clifford text-black rounded-full p-1"><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-5">
+               <path stroke-linecap="round" stroke-linejoin="round" d="m4.5 19.5 15-15m0 0H8.25m11.25 0v11.25" />
+               </svg></div></button>
+            </div>
+          </div>
+         </div>
+         <!-- 2nd -->
+          <div class="col-span-1">
+             <div class=" flex border border-gray-300 rounded-xl p-6">
+            <img class="w-150" src="assets/img2.png" alt="">
+           </div>
+          </div>
+          </div>
+         <div class="grid md:grid-cols-4 grid-cols-1 gap-6 mb-18">
+           <!-- 3rd -->
+          <div class="col-span-1">
+             <div class=" flex border border-gray-300 rounded-xl p-6">
+            <img class="w-150" src="assets/img3.png" alt="">
+           </div>
+          </div>
+          <!-- 4th -->
+          <div class="col-span-2">
+           <div class=" md:flex gap-5 border border-gray-300 rounded-xl p-6">
+            <img class="w-135" src="assets/img4.png" alt="">
+            <div class="space-y-4">
+              <h4 class="font-bold text-xl">Commercial</h4>
+              <p class="font-medium text-gray-500">The barn house captivates with its blend of rustic charm and modern.</p>
+               <button class="text-xl flex gap-2 font-bold">View Details<div class="bg-clifford text-black rounded-full p-1"><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-5">
+               <path stroke-linecap="round" stroke-linejoin="round" d="m4.5 19.5 15-15m0 0H8.25m11.25 0v11.25" />
+               </svg></div></button>
+            </div>
+          </div>
+         </div>
+         <!-- 5th -->
+         <div class="col-span-1">
+             <div class=" flex border border-gray-300 rounded-xl p-6">
+            <img class="w-150" src="assets/img5.png" alt="">
+           </div>
+          </div>
+         </div>
+        </div>
+    </section>
+
+    <!-- news -->
+     <section class="md:mx-40 mx-10">
+      <div class="flex flex-col items-center text-center space-y-2">
+        <button class="font-semibold flex text-gray-600 py-1 px-3 rounded-full bg-clifford-three"><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-5">
+        <path stroke-linecap="round" stroke-linejoin="round" d="M17.25 8.25 21 12m0 0-3.75 3.75M21 12H3" />
+        </svg>Rinterio News</button>
+        <h3 class="font-extrabold md:text-4xl text-3xl">Read Our Articles and News</h3>
+        <p class="font-medium text-gray-500 py-6">
+        The barn house captivates with its blend of rustic charm and modern sophistication, <br> featuring weathered wood, sleek metal accents.
+        </p>
+      </div>
+
+      <!-- card -->
+
+    <div class="grid md:grid-cols-3 grid-cols-1">
+
+      <div class="card bg-base-100 w-96 shadow-sm pt-7 rounded-xl mb-18">
+      <figure>
+      <img
+      src="assets/article1.png"
+      alt="" />
+    </figure>
+  <div class="card-body">
+    <p class="flex gap-2 text-gray-500"><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-6">
+    <path stroke-linecap="round" stroke-linejoin="round" d="M6.75 3v2.25M17.25 3v2.25M3 18.75V7.5a2.25 2.25 0 0 1 2.25-2.25h13.5A2.25 2.25 0 0 1 21 7.5v11.25m-18 0A2.25 2.25 0 0 0 5.25 21h13.5A2.25 2.25 0 0 0 21 18.75m-18 0v-7.5A2.25 2.25 0 0 1 5.25 9h13.5A2.25 2.25 0 0 1 21 11.25v7.5m-9-6h.008v.008H12v-.008ZM12 15h.008v.008H12V15Zm0 2.25h.008v.008H12v-.008ZM9.75 15h.008v.008H9.75V15Zm0 2.25h.008v.008H9.75v-.008ZM7.5 15h.008v.008H7.5V15Zm0 2.25h.008v.008H7.5v-.008Zm6.75-4.5h.008v.008h-.008v-.008Zm0 2.25h.008v.008h-.008V15Zm0 2.25h.008v.008h-.008v-.008Zm2.25-4.5h.008v.008H16.5v-.008Zm0 2.25h.008v.008H16.5V15Z" />
+    </svg> July 14,2025 <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-6">
+    <path stroke-linecap="round" stroke-linejoin="round" d="M17.982 18.725A7.488 7.488 0 0 0 12 15.75a7.488 7.488 0 0 0-5.982 2.975m11.963 0a9 9 0 1 0-11.963 0m11.963 0A8.966 8.966 0 0 1 12 21a8.966 8.966 0 0 1-5.982-2.275M15 9.75a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z" />
+    </svg> By Admin</p>
+
+    <h2 class="card-title font-bold text-xl">How to choose the furniture right  of your home.</h2>
+    <p class="text-gray-500">The barn house captivates with its blend of rustic charm and modern. </p>
+    <div class="card-actions">
+    <button class="text-xl flex gap-2 font-bold">Read More<div class="bg-clifford text-black rounded-full p-1"><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-5">
+    <path stroke-linecap="round" stroke-linejoin="round" d="m4.5 19.5 15-15m0 0H8.25m11.25 0v11.25" />
+    </svg></div></button>
+    </div>
+  </div>
+     </div>
+    <div class="card bg-base-100 w-96 shadow-sm pt-7 rounded-xl mb-18">
+      <figure>
+      <img
+      src="assets/article2.png"
+      alt="" />
+    </figure>
+  <div class="card-body">
+    <p class="flex gap-2 text-gray-500"><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-6">
+    <path stroke-linecap="round" stroke-linejoin="round" d="M6.75 3v2.25M17.25 3v2.25M3 18.75V7.5a2.25 2.25 0 0 1 2.25-2.25h13.5A2.25 2.25 0 0 1 21 7.5v11.25m-18 0A2.25 2.25 0 0 0 5.25 21h13.5A2.25 2.25 0 0 0 21 18.75m-18 0v-7.5A2.25 2.25 0 0 1 5.25 9h13.5A2.25 2.25 0 0 1 21 11.25v7.5m-9-6h.008v.008H12v-.008ZM12 15h.008v.008H12V15Zm0 2.25h.008v.008H12v-.008ZM9.75 15h.008v.008H9.75V15Zm0 2.25h.008v.008H9.75v-.008ZM7.5 15h.008v.008H7.5V15Zm0 2.25h.008v.008H7.5v-.008Zm6.75-4.5h.008v.008h-.008v-.008Zm0 2.25h.008v.008h-.008V15Zm0 2.25h.008v.008h-.008v-.008Zm2.25-4.5h.008v.008H16.5v-.008Zm0 2.25h.008v.008H16.5V15Z" />
+    </svg> July 14,2025 <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-6">
+    <path stroke-linecap="round" stroke-linejoin="round" d="M17.982 18.725A7.488 7.488 0 0 0 12 15.75a7.488 7.488 0 0 0-5.982 2.975m11.963 0a9 9 0 1 0-11.963 0m11.963 0A8.966 8.966 0 0 1 12 21a8.966 8.966 0 0 1-5.982-2.275M15 9.75a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z" />
+    </svg> By Admin</p>
+
+    <h2 class="card-title font-bold text-xl">How to choose the furniture right  of your home.</h2>
+    <p class="text-gray-500">The barn house captivates with its blend of rustic charm and modern. </p>
+    <div class="card-actions">
+    <button class="text-xl flex gap-2 font-bold">Read More<div class="bg-clifford text-black rounded-full p-1"><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-5">
+    <path stroke-linecap="round" stroke-linejoin="round" d="m4.5 19.5 15-15m0 0H8.25m11.25 0v11.25" />
+    </svg></div></button>
+    </div>
+  </div>
+     </div>
+    <div class="card bg-base-100 w-96 shadow-sm pt-7 rounded-xl mb-18">
+      <figure>
+      <img
+      src="assets/article3.png"
+      alt="" />
+    </figure>
+  <div class="card-body">
+    <p class="flex gap-2 text-gray-500"><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-6">
+    <path stroke-linecap="round" stroke-linejoin="round" d="M6.75 3v2.25M17.25 3v2.25M3 18.75V7.5a2.25 2.25 0 0 1 2.25-2.25h13.5A2.25 2.25 0 0 1 21 7.5v11.25m-18 0A2.25 2.25 0 0 0 5.25 21h13.5A2.25 2.25 0 0 0 21 18.75m-18 0v-7.5A2.25 2.25 0 0 1 5.25 9h13.5A2.25 2.25 0 0 1 21 11.25v7.5m-9-6h.008v.008H12v-.008ZM12 15h.008v.008H12V15Zm0 2.25h.008v.008H12v-.008ZM9.75 15h.008v.008H9.75V15Zm0 2.25h.008v.008H9.75v-.008ZM7.5 15h.008v.008H7.5V15Zm0 2.25h.008v.008H7.5v-.008Zm6.75-4.5h.008v.008h-.008v-.008Zm0 2.25h.008v.008h-.008V15Zm0 2.25h.008v.008h-.008v-.008Zm2.25-4.5h.008v.008H16.5v-.008Zm0 2.25h.008v.008H16.5V15Z" />
+    </svg> July 14,2025 <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-6">
+    <path stroke-linecap="round" stroke-linejoin="round" d="M17.982 18.725A7.488 7.488 0 0 0 12 15.75a7.488 7.488 0 0 0-5.982 2.975m11.963 0a9 9 0 1 0-11.963 0m11.963 0A8.966 8.966 0 0 1 12 21a8.966 8.966 0 0 1-5.982-2.275M15 9.75a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z" />
+    </svg> By Admin</p>
+
+    <h2 class="card-title font-bold text-xl">How to choose the furniture right  of your home.</h2>
+    <p class="text-gray-500">The barn house captivates with its blend of rustic charm and modern. </p>
+    <div class="card-actions">
+    <button class="text-xl flex gap-2 font-bold">Read More<div class="bg-clifford text-black rounded-full p-1"><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-5">
+    <path stroke-linecap="round" stroke-linejoin="round" d="m4.5 19.5 15-15m0 0H8.25m11.25 0v11.25" />
+    </svg></div></button>
+    </div>
+  </div>
+     </div>
+    </div>
+     </section>
+
+     <!-- bg -->
+    <div
+  class="hero py-20"
+  style="background-image: url(assets/bg.jpg);">
+  <div class="md:hero-content text-center">
+    <div class="w-full">
+      <!-- text -->
+        <div class="flex flex-col items-center text-center space-y-2">
+        <button class="font-semibold flex text-gray-600 py-1 px-3 rounded-full bg-clifford-three"><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-5">
+        <path stroke-linecap="round" stroke-linejoin="round" d="M17.25 8.25 21 12m0 0-3.75 3.75M21 12H3" />
+        </svg>Let’s Connect</button>
+        <h3 class="font-extrabold md:text-4xl text-3xl">Let’s Discuss Next Project</h3>
+        <p class="font-medium text-gray-500 py-6">
+        The barn house captivates with its blend of rustic charm and modern sophistication, <br> featuring weathered wood, sleek metal accents.
+        </p>
+      </div>
+      <!-- input -->
+     <div class="grid md:grid-cols-3 grid-cols-1 md:w-400 w-110 md:pl-30 pl-10 gap-6">
+        <input class="bg-white rounded-full border-none p-4" placeholder="First name*" type="text"> <input class="bg-white rounded-full border-none p-4" placeholder="Last name*" type="text"> <br>
+        <input class="bg-white rounded-full border-none p-4" placeholder="Phone number*" type="text"> <input class="bg-white rounded-full border-none p-4" placeholder="Email number*" type="text"> <br>
+        <div>
+         <textarea class="border-none md:w-245 w-100 p-4 bg-white rounded-3xl" placeholder="Write your message here" name="" id="" cols="127" rows="10"></textarea>
+       </div>
+     </div>
+     <!-- btn -->
+      <div>
+          <a class="btn md:w-248 w-100 md:mr-9 my-6 bg-clifford py-6 font-bold text-xl rounded-full">Send Mail<div class="bg-black text-white rounded-full p-1"><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-5">
+          <path stroke-linecap="round" stroke-linejoin="round" d="m4.5 19.5 15-15m0 0H8.25m11.25 0v11.25" />
+          </svg></div></a>
+      </div>
+      
+    </div>
+  </div>
+</div>
+   </main>
+
+   <footer class="bg-gray-950 flex px-5 flex-col items-center space-y-8 text-center py-24">
+   </div><div class="flex items-center gap-1">
+      <div class="bg-clifford rounded-full p-1"><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-5">
+  <path stroke-linecap="round" stroke-linejoin="round" d="m4.5 19.5 15-15m0 0H8.25m11.25 0v11.25" />
+  </svg></div> <a class="font-bold md:text-3xl text-white text-2xl">Rinterio</a></div>
+   <p class=" text-gray-400">
+        The barn house captivates with its blend of rustic charm and modern sophistication, <br> featuring weathered wood, sleek metal accents.
+        </p>
+         <ul class="text-white flex md:gap-27 gap-7">
+       <li class=""><a>Home</a></li>
+      <li class=""><a>Services</a></li>
+      <li class=""><a>Portfolio</a></li>
+      <li class=""><a>Blogs</a></li>
+      <li class=""><a>Contact Us</a></li>
+      </ul>
+      <div class="my-5">
+        <a class="btn bg-clifford md:py-5 py-7 font-bold text-xl rounded-full">Book Consult <div class="bg-black text-white rounded-full p-1"><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-5">
+  <path stroke-linecap="round" stroke-linejoin="round" d="m4.5 19.5 15-15m0 0H8.25m11.25 0v11.25" />
+</svg></div></a>
+   </footer>
+</body>
+</html>
